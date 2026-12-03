@@ -1,0 +1,22 @@
+{
+  "name": "Viktor Kalyakin",
+  "short_name": "Kalyakin",
+  "description": "SEO-ready websites, custom CMS and automation tools by Viktor Kalyakin.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.png?v=20260528",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo512.png?v=20260528",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
