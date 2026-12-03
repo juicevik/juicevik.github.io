@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /blog-admin
+Disallow: /blog-api
+Disallow: /blog-private
+
+Sitemap: https://kalyakin.page.gd/sitemap.xml
+Sitemap: https://kalyakin.page.gd/blog-sitemap.xml

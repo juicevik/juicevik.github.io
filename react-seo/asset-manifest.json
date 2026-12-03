@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/react-seo/static/css/main.bdb52b04.css",
+    "main.js": "/react-seo/static/js/main.b32bed55.js",
+    "static/js/221.9ed7d916.chunk.js": "/react-seo/static/js/221.9ed7d916.chunk.js",
+    "static/css/339.d623ba7a.chunk.css": "/react-seo/static/css/339.d623ba7a.chunk.css",
+    "static/js/339.a63d101c.chunk.js": "/react-seo/static/js/339.a63d101c.chunk.js",
+    "static/js/964.07072580.chunk.js": "/react-seo/static/js/964.07072580.chunk.js",
+    "static/js/272.be7fb439.chunk.js": "/react-seo/static/js/272.be7fb439.chunk.js",
+    "index.html": "/react-seo/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.bdb52b04.css",
+    "static/js/main.b32bed55.js"
+  ]
+}
