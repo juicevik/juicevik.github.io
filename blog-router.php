@@ -75,7 +75,7 @@ $description = $post
     : ($isBlogIndex ? 'Статьи Виктора Калякина о разработке сайтов, SEO, автоматизации, CMS и веб-технологиях.' : 'Запрошенная статья не найдена в блоге Виктора Калякина.');
 $description = blog_plain_text($description, 320);
 $canonicalPath = $post ? '/blog/' . rawurlencode((string) $post['slug']) : '/blog';
-$canonicalUrl = 'https://kalyakin.page.gd' . $canonicalPath;
+$canonicalUrl = 'https://kalyakin.is-a.dev' . $canonicalPath;
 
 $html = file_get_contents($indexPath);
 $html = blog_router_title($html, $title);
