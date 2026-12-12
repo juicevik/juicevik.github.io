@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kalyakin.page.gd/sitemap.xml
+Sitemap: https://kalyakin.is-a.dev/sitemap.xml

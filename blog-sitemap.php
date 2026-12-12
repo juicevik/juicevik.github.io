@@ -17,11 +17,11 @@ header('X-Content-Type-Options: nosniff');
 
 $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
 $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
-$entries = [['loc' => 'https://kalyakin.page.gd/blog', 'lastmod' => gmdate('Y-m-d')]];
+$entries = [['loc' => 'https://kalyakin.is-a.dev/blog', 'lastmod' => gmdate('Y-m-d')]];
 foreach ($posts as $post) {
     $lastmod = !empty($post['updatedAt']) ? substr((string) $post['updatedAt'], 0, 10) : substr((string) $post['publishedAt'], 0, 10);
     $entries[] = [
-        'loc' => 'https://kalyakin.page.gd/blog/' . rawurlencode((string) $post['slug']),
+        'loc' => 'https://kalyakin.is-a.dev/blog/' . rawurlencode((string) $post['slug']),
         'lastmod' => $lastmod,
     ];
 }
