@@ -1,0 +1,58 @@
+# Sveltia CMS configuration for the blog. Signing in uses a GitHub token that lives
+# only in the editor's browser (see docs/blog.md).
+backend:
+  name: github
+  repo: juicevik/site-source
+  branch: main
+
+app_title: kalyakin.is-a.dev blog
+site_url: https://kalyakin.is-a.dev
+display_url: https://kalyakin.is-a.dev
+publish_mode: simple
+
+# File names must be lowercase latin letters, digits and hyphens.
+slug:
+  encoding: ascii
+  clean_accents: true
+
+output:
+  omit_empty_optional_fields: true
+
+media_folder: site-recovery/public/media/blog
+public_folder: /media/blog
+
+collections:
+  - name: blog_en
+    label: Blog (English)
+    label_singular: English article
+    folder: site-recovery/content/blog/en
+    extension: md
+    format: frontmatter
+    create: true
+    slug:
+      editable: [create]
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    fields: &article_fields
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Description (search snippet and RSS, about 150 characters), widget: text }
+      - { name: date, label: Date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, format: "YYYY-MM-DD" }
+      - { name: updated, label: Updated on (optional), widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, format: "YYYY-MM-DD", required: false }
+      - { name: tags, label: Tags, widget: list, required: false, default: [] }
+      - { name: translationKey, label: "Translation key (same value in the English and Russian versions links them; latin letters, digits, hyphens)", widget: string, required: false }
+      - { name: cover, label: Cover image (optional), widget: image, required: false }
+      - { name: draft, label: "Draft (not published while ticked)", widget: boolean, default: true }
+      - { name: body, label: Article, widget: markdown }
+
+  - name: blog_ru
+    label: Блог (русский)
+    label_singular: русская статья
+    folder: site-recovery/content/blog/ru
+    extension: md
+    format: frontmatter
+    create: true
+    slug:
+      editable: [create]
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    fields: *article_fields
